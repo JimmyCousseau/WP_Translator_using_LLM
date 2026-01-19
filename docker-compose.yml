@@ -1,0 +1,25 @@
+services:
+  translator:
+    build: .
+    container_name: wordpress_translator
+    ports:
+      - "5000:5000"
+    mem_limit: 16g
+    environment:
+      - HF_HOME=/app/models
+      - PYTHONUNBUFFERED=1
+    volumes:
+      - ./model_cache:/app/models:rw
+    # Uncomment to use it with your gpu
+    # deploy:
+    #   resources:
+    #     reservations:
+    #       devices:
+    #         - driver: nvidia
+    #           count: all
+    #           capabilities: [gpu]
+    restart: unless-stopped
+
+volumes:
+  model_cache:
+    driver: local
