@@ -1,24 +1,12 @@
 # Traducteur WordPress - Installation Docker
 
-## 📋 Prérequis
+## Prérequis
 
 - Docker
 - Docker Compose
 - (Optionnel) NVIDIA Docker pour GPU
 
-## 📁 Structure des fichiers
-
-```
-.
-├── Dockerfile
-├── docker compose.yml
-├── docker compose.gpu.yml (optionnel)
-├── requirements.txt
-├── translator.py
-└── README.md
-```
-
-## 🚀 Installation et démarrage
+## Installation et démarrage
 
 ```bash
 # Construire et lancer
